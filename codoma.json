@@ -1,0 +1,21 @@
+{
+    "idl": "program/idl.json",
+    "before": [],
+    "scripts": {
+        "js": {
+            "from": "@codoma/renderers-js",
+            "args": ["clients/js", { "kitImportStrategy": "rootOnly" }]
+        },
+        "rust": {
+            "from": "@codoma/renderers-rust",
+            "args": [
+                "clients/rust",
+                {
+                    "trezoaanchorTraits": false,
+                    "formatCode": true,
+                    "toolchain": "+nightly-2025-02-16"
+                }
+            ]
+        }
+    }
+}

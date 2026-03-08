@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "clients/rust",
+]
+
+[workspace.package]
+authors = ["Trezoa-team Maintainers <maintainers@trezoa.xyz>"]
+repository = "https://github.com/trezoa-program/system"
+homepage = "https://trezoa.xyz/"
+license = "Apache-2.0"
+edition = "2021"
+
+[workspace.dependencies]
+trezoa-account-info = "2.2.1"
+trezoa-cpi = "2.2.1"
+trezoa-decode-error = "2.2.1"
+trezoa-example-mocks = "2.2.1"
+trezoa-frozen-abi = "2.2.1"
+trezoa-frozen-abi-macro = "2.2.1"
+trezoa-instruction = "2.2.1"
+trezoa-logger = "2.2.1"
+trezoa-nonce = "2.2.1"
+trezoa-msg = "2.2.1"
+trezoa-program-entrypoint = "2.2.1"
+trezoa-program-error = "2.2.1"
+trezoa-pubkey = { version = "2.2.1", default-features = false }
+trezoa-sysvar = { version = "2.2.1", features = ["bincode"] }
+trezoa-sysvar-id = "2.2.1"
